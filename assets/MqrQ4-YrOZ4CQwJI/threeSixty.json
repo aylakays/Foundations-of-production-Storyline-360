@@ -1,0 +1,32 @@
+{
+  "version": "3.85.31840.0",
+  "course_id": "6D6idgtUUUK",
+  "title": "Careers NSW",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Untitled Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6qsB44CSFhs",
+      "title": "S1 Same",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6qIZRFrcYmQ",
+      "title": "S1 Same",
+      "scene_index": "1.2"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 2180,
+    "height": 1198
+  },
+  "stage": {
+    "width": 1920,
+    "height": 1080
+  }
+}
